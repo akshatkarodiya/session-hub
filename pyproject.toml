@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "session-hub"
+version = "0.1.0"
+description = "Browse, search and tag your local AI coding sessions (Claude Code, Codex, Cursor) in one web page."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+keywords = ["claude-code", "codex", "cursor", "sessions", "search", "transcripts"]
+
+[project.scripts]
+session-hub = "session_hub.cli:main"
+
+[tool.setuptools]
+packages = ["session_hub", "session_hub.sources"]
+
+[tool.setuptools.package-data]
+session_hub = ["static/*.html"]
