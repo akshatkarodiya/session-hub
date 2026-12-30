@@ -9,8 +9,14 @@ description = "Browse, search and tag your local AI coding sessions (Claude Code
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
+authors = [{ name = "Akshat Karodiya" }]
 dependencies = []
 keywords = ["claude-code", "codex", "cursor", "sessions", "search", "transcripts"]
+
+[project.urls]
+Homepage = "https://github.com/akshatkarodiya/session-hub"
+Repository = "https://github.com/akshatkarodiya/session-hub"
+Issues = "https://github.com/akshatkarodiya/session-hub/issues"
 
 [project.scripts]
 session-hub = "session_hub.cli:main"

@@ -1,0 +1,32 @@
+name: Request a new tool source
+description: Suggest support for another AI coding tool in session-hub
+title: "[Source]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: tool_name
+    attributes:
+      label: Tool name
+      description: Which AI coding tool or IDE should be supported?
+      placeholder: e.g. Windsurf, Cline, Aider, Gemini CLI
+    validations:
+      required: true
+  - type: input
+    id: session_path
+    attributes:
+      label: Default session location
+      description: Where does the tool store session transcripts on disk (macOS / Linux / Windows)?
+      placeholder: e.g. ~/.aider.chat.history.md
+    validations:
+      required: true
+  - type: textarea
+    id: sample_format
+    attributes:
+      label: Anonymized sample transcript
+      description: Paste a small, redacted snippet of the file format (remove any secrets, paths, or personal data).
+      render: json
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Any environment variable overrides, edge cases, or links to documentation.

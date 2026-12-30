@@ -1,5 +1,9 @@
 # session-hub
 
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#install-and-run)
+
 One local web page to **browse, search and tag** your AI coding sessions across tools.
 
 - **Claude Code**, **Codex** (CLI and desktop) and **Cursor** out of the box
@@ -11,7 +15,7 @@ One local web page to **browse, search and tag** your AI coding sessions across 
 ## Install and run
 
 ```sh
-pipx install git+https://github.com/<you>/session-hub     # or: pip install .
+pipx install git+https://github.com/akshatkarodiya/session-hub     # or: pip install .
 session-hub
 ```
 
